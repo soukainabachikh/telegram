@@ -8,7 +8,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-TOKEN = "YOUR_NEW_TOKEN_HERE"  # Remember to get a new token!
+TOKEN = "5670428050:AAGZd3NyPGYq-_bPxhIyH1q6F6Iia70Ap3g"  # Remember to get a new token!
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
